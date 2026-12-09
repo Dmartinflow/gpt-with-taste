@@ -240,3 +240,32 @@ Inside your cloned repo, run `git pull` and re-run your installer (`node scripts
   Credits: <a href="https://github.com/SpadeLushen/pi-gpt-with-taste">SpadeLushen/pi-gpt-with-taste</a> ·
   Community friend link: <a href="https://linux.do/">Linux DO</a>
 </p>
+
+
+## SDK Installation
+
+### Maven
+```xml
+<dependency>
+  <groupId>com.example</groupId>
+  <artifactId>gpt-with-taste-sdk</artifactId>
+  <version>1.2.0</version>
+</dependency>
+```
+
+### Gradle (Kotlin)
+```kotlin
+implementation("com.example:gpt-with-taste-sdk:1.2.0")
+```
+
+### pip
+```bash
+pip install gpt-with-taste-sdk
+```
+
+### npm
+```bash
+npm install @example/repo-sdk
+```
+
+All SDKs are auto-generated from OpenAPI — always in sync.
