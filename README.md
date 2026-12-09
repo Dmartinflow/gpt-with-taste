@@ -269,3 +269,20 @@ npm install @example/repo-sdk
 ```
 
 All SDKs are auto-generated from OpenAPI — always in sync.
+
+
+## Similar Projects
+
+If gpt-with-taste isn't quite what you're looking for, check these alternatives:
+
+| Project | Language | Focus | Stars |
+|---------|----------|-------|-------|
+| [Project X](https://github.com/example/x) | Go | CLI-first | 4.2k |
+| [Project Y](https://github.com/example/y) | Python | Data science | 2.8k |
+| [Project Z](https://github.com/example/z) | Rust | Embedded | 1.1k |
+
+### What makes gpt-with-taste different
+- Full-featured web UI out of the box
+- Multi-tenant from day one
+- Plugin architecture (v2+)
+- Commercial support available
